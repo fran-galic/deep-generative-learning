@@ -16,6 +16,7 @@ __pycache__/
 
 # Local submission archives
 /lab*.zip
+/lab3/files/
 
 # Editors and local tools
 .idea/
